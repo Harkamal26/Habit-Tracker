@@ -1,0 +1,352 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing:border-box;
+    font-family:'Times New Roman', Times, serif;
+}
+
+body{
+    min-height:100vh;
+    width:100%;
+    background: linear-gradient(135deg, #fbc2eb,#a6c1ee);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:1rem;
+}
+
+.container{
+    width:100%;
+    max-width:1200px;
+    display:flex;
+    flex-direction:column;
+    background: linear-gradient(135deg, #f8cdda,#1d2b64);
+    padding:2rem;
+    border-radius:20px;
+}
+
+.heading{
+    margin:1rem 0;
+    text-align:center;
+    color:white;
+}
+
+.section1{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:1rem;
+    border-radius:20px;
+    background: linear-gradient(135deg, #d7dce2,#8ec5fc);
+    width:100%;
+}
+
+.section1-search{
+    width:100%;
+    display:flex;
+    gap:1rem;
+    align-items:center;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.section1-search input{
+    flex:1;
+    min-width:200px;
+    padding:0.7rem;
+    border-radius:20px;
+    border:none;
+    background: linear-gradient(135deg, #aa5656,#3e5275);
+    color:white;
+}
+
+.section1-search button{
+    width:2.5rem;
+    height:2.5rem;
+    border-radius:30%;
+    border:none;
+    box-shadow:2px 2px 4px black;
+    background: linear-gradient(135deg, #f3c6d3,#d1d1d1);
+    cursor:pointer;
+}
+
+.section1-search button:focus{
+    box-shadow:-2px -2px 4px black;
+}
+
+.section2{
+    display:flex;
+    flex-direction:column;
+    background: linear-gradient(135deg, #fbc2eb,#a6c1ee);
+    margin:1rem 0;
+    border-radius:20px;
+    align-items:center;
+    padding:1rem;
+}
+
+
+
+.main_container{
+    width:100%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:1rem;
+    flex-wrap:wrap;
+    margin-bottom:1rem;
+}
+
+.newDiv{
+    flex:1 1 350px;
+    min-width:280px;
+    border-radius:20px;
+    display:flex;
+    flex-direction:column;
+    background: linear-gradient(135deg, #f7c8e0,#c3dafe,#e5e5e5);
+    align-items:center;
+    justify-content:center;
+    box-shadow:1px 1px 4px black,-1px -1px 4px black;
+    padding:1rem;
+}
+
+.progress_container{
+    height:1rem;
+    width:70%;
+    background-color:#28366e;
+    border-radius:20px;
+}
+
+.progress_bar{
+    height:1rem;
+    width:0%;
+    background-color:palevioletred;
+    border-radius:20px;
+}
+
+.progress_teller{
+    height:1.7rem;
+    width:4rem;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-weight:bold;
+    background-color:palevioletred;
+    border-radius:20px;
+}
+
+.progress{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    width:100%;
+    gap:1rem;
+    margin-top:1rem;
+}
+
+
+
+.days{
+    height:2.3rem;
+    width:2.3rem;
+    border-radius:50%;
+    background-color:aliceblue;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:1rem;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.days_container{
+    display:flex;
+    flex-wrap:wrap;
+    gap:0.5rem;
+    justify-content:center;
+    margin-bottom:1rem;
+}
+
+.days.active-day{
+    background-color:#28366e;
+    color:white;
+}
+
+
+
+.habit,
+.editHabit{
+    flex:1 1 200px;
+    min-width:200px;
+    background: linear-gradient(135deg, #f6c1cc,#b5d8f7,#dcdcdc);
+    border-radius:20px;
+    padding:1rem;
+    box-shadow:2px 2px 4px black;
+    word-wrap:break-word;
+}
+
+.editHabit{
+    display:none;
+}
+
+
+
+.done,
+.remBtn,
+.edit{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    cursor:pointer;
+    border:none;
+    box-shadow:1px 1px 4px rgba(0,0,0,0.3);
+}
+
+.done{
+    height:2.5rem;
+    width:5rem;
+    border-radius:10px;
+    display:none;
+    background-color:#f6c1cc;
+}
+
+.remBtn{
+    height:2.5rem;
+    width:2.5rem;
+    border-radius:50%;
+    font-size:1.5rem;
+    font-weight:bold;
+    background-color:#f6c1cc;
+}
+
+.edit{
+    height:2.5rem;
+    width:4rem;
+    background-color:#f7c8e0;
+    border-radius:10px;
+}
+
+.congr_container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:1.5rem;
+    font-weight:bold;
+    min-height:200px;
+    width:100%;
+    text-align:center;
+    padding:1rem;
+    box-shadow:2px 2px 4px black;
+    border-radius:20px;
+    border:2px solid black;
+    background: linear-gradient(135deg, #f7c8e0,#c3dafe,#e5e5e5);
+}
+
+#freq,
+#regular{
+    border-radius:10px;
+    padding:0.5rem;
+    border:none;
+}
+
+#freq{
+    background-color:#a1cefc;
+}
+
+#freq:hover{
+    background-color:#606783;
+    color:white;
+}
+
+
+
+@media (max-width:768px){
+
+    .container{
+        padding:1rem;
+    }
+
+    .section1-search{
+        flex-direction:column;
+        width:100%;
+    }
+
+    .section1-search input{
+        width:100%;
+    }
+
+    .progress{
+        flex-direction:column;
+    }
+
+    .main_container{
+        flex-direction:column;
+    }
+
+    .habit,
+    .editHabit{
+        width:100%;
+    }
+
+    .days{
+        height:2rem;
+        width:2rem;
+        font-size:0.9rem;
+    }
+
+    .congr_container{
+        font-size:1.2rem;
+    }
+}
+
+
+@media (max-width:480px){
+
+    .container{
+        width:100%;
+        border-radius:10px;
+        padding:0.8rem;
+    }
+
+    h1{
+        font-size:1.8rem;
+    }
+
+    .section1{
+        padding:0.8rem;
+    }
+
+    .newDiv{
+        min-width:100%;
+    }
+
+    .days{
+        height:1.8rem;
+        width:1.8rem;
+        font-size:0.8rem;
+    }
+
+    .progress_container{
+        width:100%;
+    }
+
+    .progress_teller{
+        width:3.5rem;
+        font-size:0.8rem;
+    }
+
+    .habit,
+    .editHabit{
+        min-width:100%;
+        text-align:center;
+    }
+
+    .edit,
+    .done{
+        width:100%;
+    }
+
+    .remBtn{
+        width:100%;
+        border-radius:10px;
+    }
+}
